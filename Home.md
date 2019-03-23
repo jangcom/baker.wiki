@@ -28,7 +28,7 @@
 
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
-<pre><code>    perl baker.pl [-timestamp=key] file ...</code></pre>
+<pre><code>    perl baker.pl [file ...] [-timestamp=key]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
