@@ -29,12 +29,12 @@
 
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
-<pre><code>    perl baker.pl [file ...] [-timestamp=key]
+<pre><code>    perl baker.pl [file ...] [-timestamp=key] [-timestamp_pos=front|rear]
                   [-nofm] [-nopause]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
-<p>Back up files into respective subdirs prefixed by &#39;bak_&#39;.</p>
+<p>Back up files into respective subdirectories prefixed by &#39;bak_&#39;.</p>
 
 <h1 id="OPTIONS">OPTIONS</h1>
 
@@ -45,6 +45,12 @@
             Timestamp up to yyyymmdd_hhmm
         none
             No timestamp
+
+    -timestamp_pos=front|rear (short term: -pos, default: rear)
+        front
+            Timestamping before the filename
+        rear
+            Timestamping after the filename
 
     -nofm
         The front matter will not be displayed at the beginning of the program.
