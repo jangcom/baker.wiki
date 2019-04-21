@@ -17,6 +17,7 @@
   <li><a href="#OPTIONS">OPTIONS</a></li>
   <li><a href="#EXAMPLES">EXAMPLES</a></li>
   <li><a href="#REQUIREMENTS">REQUIREMENTS</a></li>
+  <li><a href="#SEE-ALSO">SEE ALSO</a></li>
   <li><a href="#AUTHOR">AUTHOR</a></li>
   <li><a href="#COPYRIGHT">COPYRIGHT</a></li>
   <li><a href="#LICENSE">LICENSE</a></li>
@@ -28,7 +29,8 @@
 
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
-<pre><code>    perl baker.pl [file ...] [-timestamp=key]</code></pre>
+<pre><code>    perl baker.pl [file ...] [-timestamp=key]
+                  [-nofm] [-nopause]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
 
@@ -42,7 +44,14 @@
         dt
             Timestamp up to yyyymmdd_hhmm
         none
-            No timestamp</code></pre>
+            No timestamp
+
+    -nofm
+        The front matter will not be displayed at the beginning of the program.
+
+    -nopause
+        The shell will not be paused at the end of the program.
+        Use it for a batch run.</code></pre>
 
 <h1 id="EXAMPLES">EXAMPLES</h1>
 
@@ -53,6 +62,10 @@
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
 <p>Perl 5</p>
+
+<h1 id="SEE-ALSO">SEE ALSO</h1>
+
+<p><a href="https://github.com/jangcom/baker">baker on GitHub</a></p>
 
 <h1 id="AUTHOR">AUTHOR</h1>
 
